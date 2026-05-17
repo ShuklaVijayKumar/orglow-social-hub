@@ -1,0 +1,9 @@
+[build]
+builder = "nixpacks"
+buildCommand = "cd app-shell && npm ci && npm run build"
+
+[deploy]
+startCommand = "cd app-shell && npm start"
+healthcheckPath = "/login"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"

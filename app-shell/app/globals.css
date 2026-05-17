@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/* ── Curated Radiance Design Tokens ── */
+@theme {
+  /* Brand colours */
+  --color-gold:          #B8860B;
+  --color-gold-light:    #D4A017;
+  --color-gold-muted:    #F5EDD6;
+  --color-gold-border:   #E2C97E;
+  --color-cream:         #FAF7F2;
+  --color-ink:           #1A1208;
+  --color-ink-muted:     #5C4A2A;
+
+  /* Typography */
+  --font-display: var(--font-playfair), "Georgia", serif;
+  --font-sans:    var(--font-inter),    "Helvetica Neue", sans-serif;
+
+  /* Spacing / radii */
+  --radius-panel: 0.75rem;
+}
+
+/* ── Base ── */
+html, body {
+  background-color: var(--color-cream);
+  color:            var(--color-ink);
+  font-family:      var(--font-sans);
+}
